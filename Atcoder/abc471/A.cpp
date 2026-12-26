@@ -1,0 +1,61 @@
+#include <iostream>
+#include <cstdio>
+#include <iomanip>
+#include <algorithm>
+#include <cstring>
+#include <vector>
+#include <set>
+#include <stack>
+#include <map>
+#include <queue>
+#include <bits/stdc++.h>
+#define endl '\n'
+#define ll long long 
+#define int ll
+#define pb push_back
+#define eb emplace_back 
+#define pii pair<int,int>
+#define fi first
+#define se second 
+using namespace std;
+typedef unsigned long long ull;
+const int N=1e6, M = 1e6, mod = 1e9+7, inf=1e18;
+const double eps = 1e-15;
+//2026.12.26
+
+// 使用随机数，需要在main函数重新设置随机种子，srand(time(0));
+unsigned long long rnd() {
+    return ( (unsigned long long)rand() << 32 ) ^ rand();
+}
+
+int n,m,k;
+
+bool check(int a,int b){
+    if(a+b==9) return true;
+    if(a-b==9) return true;
+    if(a<=9 && b<=9 && a*b==9) return true;
+    if(a%9==0 && a/9 == b) return true;
+    return false;
+}
+
+
+void solve(){
+	int a,b;
+    cin>>a>>b;
+    if(check(a,b)) cout<<"Nine"<<endl;
+    else cout<<"Nein"<<endl; 
+}
+
+signed main() 
+{
+	ios::sync_with_stdio(false);
+	cin.tie(0);
+	cout.tie(0);
+	int t=1;
+//	cin>>t;
+	while(t--) 
+	{
+		solve();
+	}
+	return 0;
+} 
