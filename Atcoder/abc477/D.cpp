@@ -22,6 +22,9 @@ typedef unsigned long long ull;
 const int N=1e7+10, M = 1e6, mod = 1e9+7, inf=1e9;
 const double eps = 1e-15;
 //2027.01.02
+/**
+链接: https://atcoder.jp/contests/abc477/tasks/abc477_d 
+*/
 
 // 使用随机数，需要在main函数重新设置随机种子，srand(time(0));
 unsigned long long rnd() {
